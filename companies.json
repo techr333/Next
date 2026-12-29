@@ -1,0 +1,6 @@
+[
+  {"name": "Stripe", "system": "greenhouse", "slug": "stripe"},
+  {"name": "GitLab", "system": "greenhouse", "slug": "gitlab"},
+  {"name": "TCS", "system": "custom", "url": "https://www.tcs.com/careers"},
+  {"name": "Wipro", "system": "custom", "url": "https://careers.wipro.com"}
+]
